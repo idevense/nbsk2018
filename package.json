@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "hamburgers": "^1.1.3",
-    "npm": "^6.9.0",
+    "npm": "^11.7.0",
     "slicknav": "^1.0.8"
   },
   "devDependencies": {
@@ -25,7 +25,7 @@
     "babel-preset-env": "^1.7.0",
     "babel-preset-es2015": "^6.24.1",
     "babel-register": "^6.26.0",
-    "browser-sync": "^2.23.6",
+    "browser-sync": "^2.29.3",
     "eslint": "^4.18.1",
     "eslint-config-gulp": "^3.0.1",
     "eslint-config-standard": "^11.0.0",
@@ -46,7 +46,7 @@
     "gulp-phpcs": "^2.1.0",
     "gulp-postcss": "^7.0.1",
     "gulp-print": "^5.0.0",
-    "gulp-sass": "^4.0.0",
+    "gulp-sass": "^6.0.1",
     "gulp-sort": "^2.0.0",
     "gulp-sourcemaps": "^2.6.4",
     "gulp-string-replace": "^1.0.0",
