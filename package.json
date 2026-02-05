@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "hamburgers": "^1.1.3",
-    "npm": "^6.9.0",
+    "npm": "^11.9.0",
     "slicknav": "^1.0.8"
   },
   "devDependencies": {
@@ -41,7 +41,7 @@
     "gulp-cssnano": "^2.1.2",
     "gulp-eslint": "^4.0.2",
     "gulp-if": "^2.0.2",
-    "gulp-image": "^4.3.0",
+    "gulp-image": "^6.3.1",
     "gulp-newer": "^1.4.0",
     "gulp-phpcs": "^2.1.0",
     "gulp-postcss": "^7.0.1",
